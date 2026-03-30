@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Burning - Evan Winter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="banner">
+        <img src="images/burning_bannières.jpg" alt="The Burning Banner">
+        <h1>The Burning - Evan Winter</h1>
+    </header>
+
+    <section class="books">
+        <div class="book">
+            <img src="images/burning_tome1.jpg" alt="Book 1">
+            <h2>The Rage of dragons</h2>
+            <p>The Omehi people have been fighting a battle against savage hordes for nearly two hundred years. The luckiest among them are born with the power to summon dragons or transform into colossi. All the others are destined to die in this endless war. The young Tau, who belongs to the lower caste, plans to injure himself to escape the army. But his loved ones are brutally murdered by a group of nobles. Obsessed with revenge, Tau will devote himself to an unthinkable path: becoming the greatest swordsman among the Chosen and taking justice into his own hands.</p>
+        </div>
+        <div class="book">
+            <img src="images/burning_tome2.jpg" alt="Book 2">
+            <h2>Fires of veangence</h2>
+            <p>Desperate to delay an imminent attack by the indigenous peoples of Xidda, Tau and his queen devise a perilous plan. If Tau succeeds, the queen will have the time she needs to gather her forces and launch a large-scale assault on her own capital, where her sister is presented as the “true” queen of the Omehi.If the city can be taken, if Tsiora can reclaim her throne and reunite her people, then the Omehi may have a chance to survive the coming assault.</p>
+        </div>
+    </section>
+
+    <section class="signup">
+        <h2>Join our newsletter!</h2>
+        <p>Stay updated with the latest books and events from Erwan Winter.</p>
+        <p>To contact us or stay in touch, sign up below:</p>
+
+        <form id="signupForm">
+            <label for="firstName">First Name:</label>
+            <input type="text" id="firstName" name="firstName" required>
+
+            <label for="lastName">Last Name:</label>
+            <input type="text" id="lastName" name="lastName" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="favoriteBook">Favorite Book:</label>
+            <input type="text" id="favoriteBook" name="favoriteBook">
+
+            <button type="submit">Subscribe</button>
+        </form>
+
+        <p id="thankYouMessage" style="display:none; margin-top:20px; color:#ff4500; font-weight:bold;">
+            Thank you for signing up! We’ll stay in touch.
+        </p>
+    </section>
+
+    <script>
+    document.getElementById("signupForm").addEventListener("submit", function(e) {
+        e.preventDefault(); // empêche le vrai envoi
+        document.getElementById("signupForm").style.display = "none"; // cache le formulaire
+        document.getElementById("thankYouMessage").style.display = "block"; // affiche le message
+    });
+    </script>
+</body>
+</html>
